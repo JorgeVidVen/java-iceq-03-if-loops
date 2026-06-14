@@ -1,0 +1,9 @@
+run = "bash run.sh"
+entrypoint = "Main.java"
+language = "java"
+
+[packager]
+language = "java"
+
+[packager.features]
+packageSearch = true
